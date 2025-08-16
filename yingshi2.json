@@ -1,0 +1,347 @@
+[
+    {
+        "name": "360|影视",
+        "api": "https://gt.uczyw.com/https://360zy.com/api.php/provide/vod/",
+        "note": "1"
+    },
+    {
+        "name": "木瓜|影视",
+        "api": "https://gt.uczyw.com/https://www.mdzyapi.com/api.php/provide/vod/",
+        "note": "2"
+    },
+    {
+        "name": "麻花X|影视",
+        "api": "https://sjzy.tv/api.php/provide/vod/",
+        "note": "3"
+    },
+    {
+        "name": "OK资源|影视",
+        "api": "https://api.okzy.org/api.php/provide/vod/",
+        "note": "4"
+    },
+    {
+        "name": "华数影视",
+        "api": "https://gt.uczyw.com/https://hw8.live/api.php/provide/vod/",
+        "note": "5"
+    },
+    {
+        "name": "剧集|影视",
+        "api": "https://gt.uczyw.com/http://www.fuju2024.cc:8013/ruifenglb_api.php/provide/vod/",
+        "note": "6"
+    },
+    {
+        "name": "快看|影视",
+        "api": "https://gt.uczyw.com/https://jinyingzy.com/api.php/provide/vod/",
+        "note": "7"
+    },
+    {
+        "name": "OK|影视",
+        "api": "https://gt.uczyw.com/https://okzyw9.com/api.php/provide/vod/",
+        "note": "8"
+    },
+    {
+        "name": "云图|影视",
+        "api": "https://gt.uczyw.com/https://zpsps.com/api.php/provide/vod/",
+        "note": "9"
+    },
+    {
+        "name": "小黄人|影视",
+        "api": "https://gt.uczyw.com/https://iqyi.xiaohuangrentv.com/api.php/provide/vod/",
+        "note": "10"
+    },
+    {
+        "name": "奶牛|影视",
+        "api": "https://gt.uczyw.com/https://api.niuniuzy.me/api.php/provide/vod/",
+        "note": "11"
+    },
+    {
+        "name": "八一|影视",
+        "api": "https://gt.uczyw.com/https://cj.yayazy.net/api.php/provide/vod/",
+        "note": "12"
+    },
+    {
+        "name": "画质|影视",
+        "api": "https://gt.uczyw.com/https://cj.vodimg.top/api.php/provide/vod/",
+        "note": "13"
+    },
+    {
+        "name": "U酷|影视",
+        "api": "https://gt.uczyw.com/https://api.ukuapi.com/api.php/provide/vod/",
+        "note": "14"
+    },
+    {
+        "name": "凤凰|影视",
+        "api": "https://gt.uczyw.com/https://hhzyapi.com/api.php/provide/vod",
+        "note": "15"
+    },
+    {
+        "name": "聚力|影视",
+        "api": "https://gt.uczyw.com/https://jszyapi.com/api.php/provide/vod",
+        "note": "16"
+    },
+    {
+        "name": "索尼|影视",
+        "api": "https://suoniapi.com/api.php/provide/vod/",
+        "note": "17"
+    },
+    {
+        "name": "ikun|影视",
+        "api": "https://gt.uczyw.com/https://ikunzyapi.com/api.php/provide/vod/",
+        "note": "18"
+    },
+    {
+        "name": "非凡|影视",
+        "api": "https://gt.uczyw.com/http://cj.ffzyapi.com/api.php/provide/vod/",
+        "note": "19"
+    },
+    {
+        "name": "量子|影视",
+        "api": "https://gt.uczyw.com/https://cj.lziapi.com/api.php/provide/vod/",
+        "note": "20"
+    },
+    {
+        "name": "暴风|影视",
+        "api": "https://gt.uczyw.com/https://bfzyapi.com/api.php/provide/vod/",
+        "note": "21"
+    },
+    {
+        "name": "红牛|影视",
+        "api": "https://gt.uczyw.com/https://www.hongniuzy2.com/api.php/provide/vod/",
+        "note": "22"
+    },
+    {
+        "name": "快车|影视",
+        "api": "https://gt.uczyw.com/https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
+        "note": "23"
+    },
+    {
+        "name": "闪电|影视",
+        "api": "http://sdzyapi.com/api.php/provide/vod/",
+        "note": "24"
+    },
+    {
+        "name": "樱花|影视",
+        "api": "https://gt.uczyw.com/https://m3u8.apiyhzy.com/api.php/provide/vod/",
+        "note": "25"
+    },
+    {
+        "name": "金鹰|影视",
+        "api": "https://gt.uczyw.com/https://collect.wolongzyw.com/api.php/provide/vod/",
+        "note": "26"
+    },
+    {
+        "name": "虎牙|影视",
+        "api": "https://gt.uczyw.com/https://www.huyaapi.com/api.php/provide/vod/",
+        "note": "27"
+    },
+    {
+        "name": "南瓜|影视",
+        "api": "https://gt.uczyw.com/https://p2100.net/api.php/provide/vod/",
+        "note": "28"
+    },
+    {
+        "name": "无尽|影视",
+        "api": "https://gt.uczyw.com/https://api.wujinapi.com/api.php/provide/vod/",
+        "note": "29"
+    },
+    {
+        "name": "速播|影视",
+        "api": "https://subocaiji.com/api.php/provide/vod/",
+        "note": "30"
+    },
+    {
+        "name": "猫能|影视",
+        "api": "https://gt.uczyw.com/https://caiji.moduapi.cc/api.php/provide/vod/",
+        "note": "31"
+    },
+    {
+        "name": "最大|影视",
+        "api": "https://gt.uczyw.com/http://zuidazy.me/api.php/provide/vod/",
+        "note": "32"
+    },
+    {
+        "name": "葫芦|影视",
+        "api": "https://gt.uczyw.com/https://hhzyapi.com/api.php/provide/vod/",
+        "note": "33"
+    },
+    {
+        "name": "新浪|影视",
+        "api": "https://gt.uczyw.com/https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+        "note": "34"
+    },
+    {
+        "name": "360|点播",
+        "api": "https://360zy.com/api.php/provide/vod/",
+        "note": "35"
+    },
+    {
+        "name": "豆瓣|点播",
+        "api": "https://caiji.dbzy.tv/api.php/provide/vod/at/josn",
+        "note": "36"
+    },
+    {
+        "name": "旺旺|点播",
+        "api": "https://api.wwzy.tv/api.php/provide/vod/",
+        "note": "37"
+    },
+    {
+        "name": "墨斗|点播",
+        "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+        "note": "38"
+    },
+    {
+        "name": "黑木耳|点播",
+        "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
+        "note": "39"
+    },
+    {
+        "name": "华为吧|点播",
+        "api": "https://hw8.live/api.php/provide/vod/",
+        "note": "40"
+    },
+    {
+        "name": "腐剧|点播",
+        "api": "http://www.fuju2024.cc:8013/ruifenglb_api.php/provide/vod/",
+        "note": "41"
+    },
+    {
+        "name": "金鹰|点播",
+        "api": "https://jinyingzy.com/api.php/provide/vod/",
+        "note": "42"
+    },
+    {
+        "name": "OK|点播",
+        "api": "https://okzyw9.com/api.php/provide/vod/",
+        "note": "43"
+    },
+    {
+        "name": "宝片|点播",
+        "api": "https://zpsps.com/api.php/provide/vod/",
+        "note": "44"
+    },
+    {
+        "name": "小黄人|点播",
+        "api": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod/",
+        "note": "45"
+    },
+    {
+        "name": "牛牛|点播",
+        "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+        "note": "46"
+    },
+    {
+        "name": "丫丫|点播",
+        "api": "https://cj.yayazy.net/api.php/provide/vod/",
+        "note": "47"
+    },
+    {
+        "name": "影图|点播",
+        "api": "https://cj.vodimg.top/api.php/provide/vod/",
+        "note": "48"
+    },
+    {
+        "name": "U酷|点播",
+        "api": "https://api.ukuapi.com/api.php/provide/vod/",
+        "note": "49"
+    },
+    {
+        "name": "豪华|点播",
+        "api": "https://hhzyapi.com/api.php/provide/vod",
+        "note": "50"
+    },
+    {
+        "name": "极速|点播",
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "note": "51"
+    },
+    {
+        "name": "索尼|点播",
+        "api": "https://suoniapi.com/api.php/provide/vod/",
+        "note": "52"
+    },
+    {
+        "name": "ikun|点播",
+        "api": "https://ikunzyapi.com/api.php/provide/vod/",
+        "note": "53"
+    },
+    {
+        "name": "非凡|点播",
+        "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+        "note": "54"
+    },
+    {
+        "name": "量子|点播",
+        "api": "https://cj.lziapi.com/api.php/provide/vod/",
+        "note": "55"
+    },
+    {
+        "name": "暴风|点播",
+        "api": "https://bfzyapi.com/api.php/provide/vod/",
+        "note": "56"
+    },
+    {
+        "name": "红牛|点播",
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+        "note": "57"
+    },
+    {
+        "name": "快车|点播",
+        "api": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
+        "note": "58"
+    },
+    {
+        "name": "闪电|点播",
+        "api": "http://sdzyapi.com/api.php/provide/vod/",
+        "note": "59"
+    },
+    {
+        "name": "樱花|点播",
+        "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+        "note": "60"
+    },
+    {
+        "name": "卧龙|点播",
+        "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+        "note": "61"
+    },
+    {
+        "name": "虎牙|点播",
+        "api": "https://www.huyaapi.com/api.php/provide/vod/",
+        "note": "62"
+    },
+    {
+        "name": "飘零|点播",
+        "api": "https://p2100.net/api.php/provide/vod/",
+        "note": "63"
+    },
+    {
+        "name": "无尽|点播",
+        "api": "https://api.wujinapi.com/api.php/provide/vod/",
+        "note": "64"
+    },
+    {
+        "name": "速博|点播",
+        "api": "https://subocaiji.com/api.php/provide/vod/",
+        "note": "65"
+    },
+    {
+        "name": "魔都|点播",
+        "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+        "note": "66"
+    },
+    {
+        "name": "最大|点播",
+        "api": "http://zuidazy.me/api.php/provide/vod/",
+        "note": "67"
+    },
+    {
+        "name": "火狐|点播",
+        "api": "https://hhzyapi.com/api.php/provide/vod/",
+        "note": "68"
+    },
+    {
+        "name": "新浪|点播",
+        "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+        "note": "69"
+    }
+]
